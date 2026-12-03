@@ -1,8 +1,8 @@
 dataset,timestamp,status,n_rows,message
-basin_volumes,2026-12-01 07:58:15,success,1092,NA
-stats_can_release_date,2026-12-01 07:58:15,failure,NA,cannot open the connection
-population_served,2026-12-01 07:58:15,success,84,NA
-population_release_date,2026-12-01 07:58:15,failure,NA,cannot open the connection
-effluent_id,2026-12-01 07:58:16,success,18,NA
-effluent_monitoring,2026-12-01 07:58:26,success,72392,NA
-effluent_lastModified,2026-12-01 07:58:27,success,1,NA
+basin_volumes,2026-12-03 19:09:01,success,1092,NA
+stats_can_release_date,2026-12-03 19:09:01,failure,NA,cannot open the connection
+population_served,2026-12-03 19:09:10,success,84,NA
+population_release_date,2026-12-03 19:09:10,failure,NA,cannot open the connection
+effluent_id,2026-12-03 19:09:12,success,18,NA
+effluent_monitoring,2026-12-03 19:09:22,success,72392,NA
+effluent_lastModified,2026-12-03 19:09:23,success,1,NA
