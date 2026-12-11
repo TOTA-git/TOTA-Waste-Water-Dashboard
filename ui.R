@@ -126,6 +126,17 @@ ui <- dashboardPage(
  
 #OVERVIEW TAB ---------------------------------------------------------------------------------------
   dashboardBody(
+    tags$style(HTML("
+          @media (min-width: 601px) and (max-width: 1100px) {
+            .tablet .col-sm-4 {
+              width: 100% !important;
+              max-width: 100% !important;}
+              
+            .tablet .col-sm-3 {
+              width: 100% !important;
+              max-width: 100% !important;}
+          }")),
+    
     use_theme(TOTA_theme),
     
     tabItems(
@@ -293,10 +304,13 @@ ui <- dashboardPage(
             subtitle = "Updated Annually by Government of Canada, Environmental Protection Branch."
           ),
           
-          valueBoxOutput("NumSystems", width = 3),
-          valueBoxOutput("TotalEffVol", width = 3),
-          valueBoxOutput("AvgDailyEff", width = 3),
-          valueBoxOutput("YoYEff", width = 3),
+          div(
+            class = "tablet",
+            valueBoxOutput("NumSystems", width = 3),
+            valueBoxOutput("TotalEffVol", width = 3),
+            valueBoxOutput("AvgDailyEff", width = 3),
+            valueBoxOutput("YoYEff", width = 3)
+          ),
           
           box(
             title = "Wastewater Systems in the Region",
@@ -385,10 +399,13 @@ ui <- dashboardPage(
             subtitle = "Updated by Statistics Canada."
           ),
           
-          valueBoxOutput("TotalVolume", width = 4),
-          valueBoxOutput("TotalBCtoTO", width = 4),
-          valueBoxOutput("YoY", width = 4),
-          # valueBoxOutput("VolumeChange", width = 3),
+          div(
+            class = "tablet",
+            valueBoxOutput("TotalVolume", width = 4),
+            valueBoxOutput("TotalBCtoTO", width = 4),
+            valueBoxOutput("YoY", width = 4)
+            # valueBoxOutput("VolumeChange", width = 3),
+          ),
           
           box(
             title = "Select a Drainage Region",
@@ -476,10 +493,13 @@ ui <- dashboardPage(
             subtitle = "Updated by Statistics Canada."
           ),
           
-          valueBoxOutput("TotalPop", width = 4),
-          valueBoxOutput("PopBCtoTO", width = 4),
-          valueBoxOutput("YoYpop", width = 4),
-          # valueBoxOutput("popChange", width = 3),
+          div(
+            class = "tablet",
+            valueBoxOutput("TotalPop", width = 4),
+            valueBoxOutput("PopBCtoTO", width = 4),
+            valueBoxOutput("YoYpop", width = 4)
+            # valueBoxOutput("popChange", width = 3),
+          ),
           
           box(
             title = "Population Served by Drainage Region",
@@ -551,10 +571,13 @@ ui <- dashboardPage(
             )
           ),
           
-          valueBoxOutput("PerCapitaYear", width = 4),
-          valueBoxOutput("PerCapitaDay", width = 4),
-          valueBoxOutput("YoYCapita", width = 4),
-          # valueBoxOutput("ChangeOverYears", width = 3),
+          div(
+            class = "tablet",
+            valueBoxOutput("PerCapitaYear", width = 4),
+            valueBoxOutput("PerCapitaDay", width = 4),
+            valueBoxOutput("YoYCapita", width = 4)
+            # valueBoxOutput("ChangeOverYears", width = 3),
+          ),
           
           box(
             title = paste0("Volume Processed Per Person Served ", min(df_pop_vol_TO$REF_DATE), " - " , max(df_pop_vol_TO$REF_DATE)),
